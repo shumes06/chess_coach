@@ -1,0 +1,12 @@
+# build outputs
+/chess_coach
+/chess_coach_llm
+/tests/perft
+*.o
+*.dSYM/
+
+# saved games
+*.pgn
+
+# macOS
+.DS_Store
